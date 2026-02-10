@@ -1,0 +1,3 @@
+# Jekyll configuration to ensure .well-known directory is served
+include:
+  - .well-known
